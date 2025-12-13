@@ -63,4 +63,13 @@ vite-project/
 └── .gitignore
 
 
+---
+
+## ⚙️ Installation & Setup
+
+### 1️⃣ Clone the Repository
+```bash
+git clone https://github.com/shuli-h/Coffee-Bar-.git
+
+
 
