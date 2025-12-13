@@ -71,6 +71,8 @@ vite-project/
 ```bash
 git clone https://github.com/shuli-h/Coffee-Bar-.git
 
+---
+
 ### 2️⃣ Install Dependencies
 
 npm install          # Install Front-End dependencies
