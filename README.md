@@ -93,10 +93,10 @@ PORT=5000
 --- 
 
 ### 4️⃣ Run the Project 
-# Run Front-End
+Run Front-End:
 npm run dev
 
-# Run Back-End (Express)
+Run Back-End (Express):
 cd server
 npm start
 
@@ -104,4 +104,4 @@ npm start
 
 ## ✨ Author
 
-Shuli Hatuka
+Shuli Hatuca
