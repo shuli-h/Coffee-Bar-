@@ -6,12 +6,6 @@ The project combines modern UI design with a functional server-side API and data
 
 ---
 
-## 🖥️ Preview
-📸 **Landing Page Screenshot**  
-![Landing Page Preview](src/assets/coffeecup.png)
-
----
-
 ## 🚀 Features
 
 ### 🌐 Client (Front-End)
@@ -46,7 +40,27 @@ The project combines modern UI design with a functional server-side API and data
 
 ---
 
+
 ## 📂 Project Structure
+
+vite-project/
+├── server/
+│ ├── index.js # Express server entry
+│ ├── config.js # Database connection (MongoDB URI)
+│ ├── models.js # Mongoose models
+│ ├── routes/ # API endpoints
+│ ├── package.json
+│
+├── src/
+│ ├── assets/ # Coffee images & stains
+│ ├── components/ # Reusable components (SignupForm)
+│ ├── pages/ # LandingPage, Success
+│ ├── App.jsx
+│ └── main.jsx
+│
+├── package.json # Frontend dependencies
+├── vite.config.js
+└── .gitignore
 
 
 
