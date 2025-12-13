@@ -81,3 +81,8 @@ npm install          # Install Front-End dependencies
 cd server
 npm install          # Install Back-End dependencies
 
+---
+
+### 3️⃣ Set Up Environment Variables
+
+Create a .env file inside the /server folder and add:
