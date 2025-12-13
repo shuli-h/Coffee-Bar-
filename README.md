@@ -86,3 +86,22 @@ npm install          # Install Back-End dependencies
 ### 3️⃣ Set Up Environment Variables
 
 Create a .env file inside the /server folder and add:
+MONGO_URI=your_mongodb_connection_string
+PORT=5000
+
+
+--- 
+
+### 4️⃣ Run the Project 
+# Run Front-End
+npm run dev
+
+# Run Back-End (Express)
+cd server
+npm start
+
+---
+
+## ✨ Author
+
+Shuli Hatuka
